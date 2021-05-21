@@ -16,19 +16,23 @@ LangBanana, a SoundCloud clone, is a website that allows users to upload, search
 
 * All users can search the site to find content (tracks, albums, playlists, and/or users) related to their search request
 
-## 4. Playlists
+## 4. Tracks
+
+* Logged-in users can upload tracks and/or albums to the LangBanana site for other users to listen to.
+
+## 5. Playlists
 
 * Logged-in users can create playlists of selected tracks
 
-## 5. Listening
+## 6. Listening
 
 * Users can listen to selected tracks on the site.
 
-## 6. Commenting and Liking
+## 7. Commenting and Liking
 
 * Logged-in users can comment on tracks, albums, and other users.
 * Logged-in users can like tracks, albums, and other users.
 
-## 7. User Pages
+## 8. User Pages
 
 * Logged-in users can access their own user page which displays content about tracks they have listened to, as well as their playlists and any comments from other users about them.
